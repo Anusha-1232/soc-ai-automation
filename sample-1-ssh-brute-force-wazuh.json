@@ -1,0 +1,1 @@
+{"rule":{"level":10,"description":"SSH brute force: many failed passwords"},"agent":{"name":"web-server-01"},"data":{"srcip":"183.62.140.253","dstuser":"root"}}
