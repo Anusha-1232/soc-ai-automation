@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-29T16:44:05+0000",
+  "rule": {
+    "level": 7,
+    "description": "Integrity checksum changed.",
+    "id": "550",
+    "mitre": {
+      "id": [
+        "T1565.001"
+      ],
+      "technique": [
+        "Stored Data Manipulation"
+      ]
+    },
+    "firedtimes": 1,
+    "groups": [
+      "ossec",
+      "syscheck",
+      "syscheck_entry_modified"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "kalilinux",
+    "ip": "192.168.1.61"
+  },
+  "manager": {
+    "name": "wazuh-server"
+  },
+  "id": "1798562645.10004",
+  "full_log": "File '/etc/passwd' modified. Mode: realtime. Changed attributes: size,mtime,md5,sha1,sha256",
+  "syscheck": {
+    "path": "/etc/passwd",
+    "mode": "realtime",
+    "event": "modified",
+    "changed_attributes": [
+      "size",
+      "mtime",
+      "md5",
+      "sha1",
+      "sha256"
+    ]
+  }
+}

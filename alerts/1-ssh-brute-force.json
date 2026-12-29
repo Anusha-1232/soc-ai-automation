@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-04T11:57:11+0000",
+  "rule": {
+    "level": 8,
+    "description": "Maximum authentication attempts exceeded.",
+    "id": "5758",
+    "mitre": {
+      "id": [
+        "T1110"
+      ],
+      "technique": [
+        "Brute Force"
+      ]
+    },
+    "firedtimes": 6,
+    "groups": [
+      "syslog",
+      "sshd",
+      "authentication_failed"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "kalilinux",
+    "ip": "192.168.1.61"
+  },
+  "manager": {
+    "name": "wazuh-server"
+  },
+  "id": "1796385431.169625",
+  "full_log": "Dec 04 11:57:04 kali sshd-session[323339]: error: maximum authentication attempts exceeded for kali from 192.168.1.36 port 57064 ssh2 [preauth]",
+  "data": {
+    "srcip": "192.168.1.36",
+    "srcport": "57064",
+    "dstuser": "kali"
+  }
+}

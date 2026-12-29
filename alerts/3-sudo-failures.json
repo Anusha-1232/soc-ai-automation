@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-29T16:43:05+0000",
+  "rule": {
+    "level": 10,
+    "description": "Three failed attempts to run sudo",
+    "id": "5404",
+    "mitre": {
+      "id": [
+        "T1548.003"
+      ],
+      "technique": [
+        "Sudo and Sudo Caching"
+      ]
+    },
+    "firedtimes": 1,
+    "groups": [
+      "syslog",
+      "sudo"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "kalilinux",
+    "ip": "192.168.1.61"
+  },
+  "manager": {
+    "name": "wazuh-server"
+  },
+  "id": "1798562585.10003",
+  "full_log": "Dec 29 16:43:05 kali sudo: kali : 3 incorrect password attempts ; TTY=pts/0 ; PWD=/home/kali ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow",
+  "data": {
+    "srcuser": "kali",
+    "dstuser": "root",
+    "command": "/usr/bin/cat /etc/shadow"
+  }
+}

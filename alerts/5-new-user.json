@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-29T16:45:05+0000",
+  "rule": {
+    "level": 8,
+    "description": "New user added to the system.",
+    "id": "5902",
+    "mitre": {
+      "id": [
+        "T1136"
+      ],
+      "technique": [
+        "Create Account"
+      ]
+    },
+    "firedtimes": 1,
+    "groups": [
+      "syslog",
+      "adduser"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "kalilinux",
+    "ip": "192.168.1.61"
+  },
+  "manager": {
+    "name": "wazuh-server"
+  },
+  "id": "1798562705.10005",
+  "full_log": "Dec 29 16:45:05 kali useradd[4402]: new user: name=support2, UID=1002, GID=1002, home=/home/support2, shell=/bin/bash",
+  "data": {
+    "dstuser": "support2",
+    "uid": "1002",
+    "home": "/home/support2",
+    "shell": "/bin/bash"
+  }
+}

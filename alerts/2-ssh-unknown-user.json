@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-29T16:42:05+0000",
+  "rule": {
+    "level": 5,
+    "description": "sshd: Attempt to login using a non-existent user",
+    "id": "5710",
+    "mitre": {
+      "id": [
+        "T1110.001"
+      ],
+      "technique": [
+        "Password Guessing"
+      ]
+    },
+    "firedtimes": 1,
+    "groups": [
+      "syslog",
+      "sshd",
+      "invalid_login"
+    ]
+  },
+  "agent": {
+    "id": "001",
+    "name": "kalilinux",
+    "ip": "192.168.1.61"
+  },
+  "manager": {
+    "name": "wazuh-server"
+  },
+  "id": "1798562525.10002",
+  "full_log": "Dec 29 16:42:05 kali sshd-session[4188]: Invalid user admin from 66.132.195.83 port 40112",
+  "data": {
+    "srcip": "66.132.195.83",
+    "srcport": "40112",
+    "srcuser": "admin"
+  }
+}
