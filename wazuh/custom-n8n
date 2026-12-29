@@ -1,0 +1,4 @@
+#!/bin/sh
+# Wazuh calls this file as: custom-n8n <alert file> <api key> <hook url>
+# It sends the alert to the n8n webhook without changing it.
+curl -s -m 10 -X POST -H "Content-Type: application/json" --data-binary @"$1" "$3"

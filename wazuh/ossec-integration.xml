@@ -1,0 +1,6 @@
+<integration>
+  <name>custom-n8n</name>
+  <hook_url>http://127.0.0.1:5678/webhook/soc-alert</hook_url>
+  <rule_id>5758,5710,5404,550,5902</rule_id>
+  <alert_format>json</alert_format>
+</integration>
